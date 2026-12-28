@@ -1,0 +1,324 @@
+{
+  "SALON": {
+    "name": "Crown Cutts",
+    "tagline": "Precision Grooming & Hair Styling",
+    "address": "Shop no 4, NN-Commercial, Commander City, M9 Motorway",
+    "hours": "9:00 AM – 11:00 PM",
+    "phoneDisplay": "03058545286",
+    "whatsapp": "923058545286",
+    "isSample": false
+  },
+  "CATEGORIES": [
+    "Haircuts",
+    "Beard & Grooming",
+    "Hair Color & Treatments",
+    "Packages"
+  ],
+  "CATEGORY_IMAGES": {
+    "Haircuts": {
+      "image": "/images/salon-02.jpg",
+      "alt": "Barber blending a skin fade with clippers",
+      "blurb": "Precision cuts shaped to your head, finished sharp."
+    },
+    "Beard & Grooming": {
+      "image": "/images/salon-03.jpg",
+      "alt": "Straight-razor beard shaping in the salon",
+      "blurb": "Sculpted beards, royal shaves and fresh skin."
+    },
+    "Hair Color & Treatments": {
+      "image": "/images/salon-04.jpg",
+      "alt": "Stylist applying hair colour to a client",
+      "blurb": "Rich colour, dimensional highlights, silky repair."
+    },
+    "Packages": {
+      "image": "/images/salon-01.jpg",
+      "alt": "Luxury salon interior with black and gold barber chairs",
+      "blurb": "Complete grooming rituals, better value together."
+    }
+  },
+  "SERVICES": [
+    {
+      "id": 1,
+      "category": "Haircuts",
+      "name": "Signature Haircut",
+      "price": 1500,
+      "durationMin": 45,
+      "description": "Consultation, precision cut, wash and styled finish.",
+      "image": "/images/salon-02.jpg",
+      "alt": "Barber blending a skin fade with clippers"
+    },
+    {
+      "id": 2,
+      "category": "Haircuts",
+      "name": "Skin Fade",
+      "price": 1200,
+      "durationMin": 40,
+      "description": "Clean skin fade blended to your head shape, sharp edges.",
+      "image": "/images/salon-05.jpg",
+      "alt": "Close-up of precision fade detailing"
+    },
+    {
+      "id": 3,
+      "category": "Haircuts",
+      "name": "Kids Haircut (Under 12)",
+      "price": 800,
+      "durationMin": 30,
+      "description": "Patient, gentle cut for young gentlemen.",
+      "image": "/images/salon-06.jpg",
+      "alt": "Young man with a sharp brush-up fade hairstyle"
+    },
+    {
+      "id": 4,
+      "category": "Haircuts",
+      "name": "Haircut + Wash & Blow-Dry",
+      "price": 2000,
+      "durationMin": 60,
+      "description": "Full cut with a relaxing wash and blow-dry finish.",
+      "image": "/images/salon-07.jpg",
+      "alt": "Man with a razor taper haircut and trimmed beard"
+    },
+    {
+      "id": 5,
+      "category": "Beard & Grooming",
+      "name": "Beard Trim & Shape",
+      "price": 700,
+      "durationMin": 25,
+      "description": "Beard sculpted to your jawline with clean cheek lines.",
+      "image": "/images/salon-03.jpg",
+      "alt": "Barber shaping a beard line with a straight razor"
+    },
+    {
+      "id": 6,
+      "category": "Beard & Grooming",
+      "name": "Royal Hot Towel Shave",
+      "price": 1000,
+      "durationMin": 35,
+      "description": "Straight-razor shave with hot towels and soothing balm.",
+      "image": "/images/salon-03.jpg",
+      "alt": "Barber shaping a beard line with a straight razor"
+    },
+    {
+      "id": 7,
+      "category": "Beard & Grooming",
+      "name": "Beard Colour / Grey Blending",
+      "price": 900,
+      "durationMin": 30,
+      "description": "Natural-looking grey coverage for a sharper beard.",
+      "image": "/images/salon-04.jpg",
+      "alt": "Stylist brushing colour through sectioned hair"
+    },
+    {
+      "id": 8,
+      "category": "Beard & Grooming",
+      "name": "Face Cleanup & Scrub",
+      "price": 1200,
+      "durationMin": 30,
+      "description": "Deep cleanse, scrub and moisturise for fresh skin.",
+      "image": "/images/salon-08.jpg",
+      "alt": "Man with a textured contour taper haircut"
+    },
+    {
+      "id": 9,
+      "category": "Hair Color & Treatments",
+      "name": "Global Hair Colour",
+      "price": 4500,
+      "durationMin": 90,
+      "description": "Full-head colour with premium, ammonia-free products.",
+      "image": "/images/salon-04.jpg",
+      "alt": "Stylist brushing colour through sectioned hair"
+    },
+    {
+      "id": 10,
+      "category": "Hair Color & Treatments",
+      "name": "Highlights / Balayage",
+      "price": 6500,
+      "durationMin": 120,
+      "description": "Dimensional highlights tailored to your style.",
+      "image": "/images/salon-04.jpg",
+      "alt": "Stylist brushing colour through sectioned hair"
+    },
+    {
+      "id": 11,
+      "category": "Hair Color & Treatments",
+      "name": "Keratin Smooth Treatment",
+      "price": 9000,
+      "durationMin": 150,
+      "description": "Frizz-free, silky, manageable hair for months.",
+      "image": "/images/salon-08.jpg",
+      "alt": "Man with smooth, styled textured hair"
+    },
+    {
+      "id": 12,
+      "category": "Hair Color & Treatments",
+      "name": "Hair Spa & Scalp Treatment",
+      "price": 2500,
+      "durationMin": 50,
+      "description": "Deep-conditioning spa ritual with scalp massage.",
+      "image": "/images/salon-08.jpg",
+      "alt": "Man with smooth, styled textured hair"
+    },
+    {
+      "id": 13,
+      "category": "Packages",
+      "name": "Gentleman's Package",
+      "price": 2500,
+      "durationMin": 75,
+      "description": "Haircut + beard trim + face cleanup. Our most booked combo.",
+      "image": "/images/salon-01.jpg",
+      "alt": "Luxury salon interior with black and gold barber chairs"
+    },
+    {
+      "id": 14,
+      "category": "Packages",
+      "name": "Groom Package",
+      "price": 12000,
+      "durationMin": 180,
+      "description": "Haircut, shave, facial, hair spa and styling for the big day.",
+      "image": "/images/salon-07.jpg",
+      "alt": "Man with a razor taper haircut and trimmed beard"
+    },
+    {
+      "id": 15,
+      "category": "Packages",
+      "name": "Father & Son Package",
+      "price": 2000,
+      "durationMin": 70,
+      "description": "Two haircuts, one visit — bring the young man along.",
+      "image": "/images/salon-06.jpg",
+      "alt": "Young man with a sharp brush-up fade hairstyle"
+    }
+  ],
+  "STYLISTS": [
+    {
+      "name": "Mr Wali",
+      "specialty": "Skin Fades & Sharp Line-Ups",
+      "experience": "Master Barber",
+      "rating": 4.9,
+      "image": "/images/salon-02.jpg",
+      "alt": "Mr Wali finishing a skin fade with clippers"
+    },
+    {
+      "name": "Mr Irfan",
+      "specialty": "Beard Sculpting & Hot Towel Shave",
+      "experience": "Master Barber",
+      "rating": 4.9,
+      "image": "/images/salon-03.jpg",
+      "alt": "Mr Irfan shaping a beard in the salon"
+    }
+  ],
+  "TIME_SLOTS": [
+    "9:00 AM",
+    "10:00 AM",
+    "11:00 AM",
+    "12:00 PM",
+    "1:00 PM",
+    "2:00 PM",
+    "3:00 PM",
+    "4:00 PM",
+    "5:00 PM",
+    "6:00 PM",
+    "7:00 PM",
+    "8:00 PM",
+    "9:00 PM",
+    "10:00 PM",
+    "11:00 PM"
+  ],
+  "REVIEWS": [
+    {
+      "name": "Ahmed Raza",
+      "service": "Skin Fade",
+      "stars": 5,
+      "text": "The fade was clean and the finish was razor sharp. Best grooming lounge on M9 Motorway."
+    },
+    {
+      "name": "Usman Khan",
+      "service": "Gentleman's Package",
+      "stars": 5,
+      "text": "Relaxing hot towel shave and great attention to detail. Highly recommended."
+    },
+    {
+      "name": "Bilal Tariq",
+      "service": "Hair Colour",
+      "stars": 5,
+      "text": "Colour came out exactly like the reference photo. Clean setup and skilled barbers."
+    }
+  ],
+  "GALLERY": [
+    {
+      "image": "/images/salon-07.jpg",
+      "title": "Razor Taper Finish",
+      "tag": "Signature Finish",
+      "alt": "Man with a razor taper haircut and trimmed beard"
+    },
+    {
+      "image": "/images/salon-02.jpg",
+      "title": "Skin Fade in Progress",
+      "tag": "Before → Signature Finish",
+      "alt": "Close-up of a skin fade being blended with clippers"
+    },
+    {
+      "image": "/images/salon-03.jpg",
+      "title": "Straight-Razor Beard Line",
+      "tag": "Signature Finish",
+      "alt": "Barber shaping a beard line with a straight razor"
+    },
+    {
+      "image": "/images/salon-08.jpg",
+      "title": "Textured Contour Taper",
+      "tag": "Signature Finish",
+      "alt": "Man with a textured contour taper haircut"
+    },
+    {
+      "image": "/images/salon-04.jpg",
+      "title": "Colour Application",
+      "tag": "Before → Signature Finish",
+      "alt": "Stylist brushing colour through sectioned hair"
+    },
+    {
+      "image": "/images/salon-06.jpg",
+      "title": "Sharp Brush-Up",
+      "tag": "Signature Finish",
+      "alt": "Young man with a sharp brush-up fade hairstyle"
+    },
+    {
+      "image": "/images/salon-05.jpg",
+      "title": "Precision Fade Detail",
+      "tag": "Signature Finish",
+      "alt": "Black and white close-up of fade detailing"
+    },
+    {
+      "image": "/images/salon-01.jpg",
+      "title": "The Salon Floor",
+      "tag": "Crown Cutts",
+      "alt": "Luxury salon interior with black and gold barber chairs"
+    }
+  ],
+  "STATS": [
+    {
+      "value": "5,000+",
+      "label": "Happy Clients"
+    },
+    {
+      "value": "2",
+      "label": "Master Stylists"
+    },
+    {
+      "value": "10+",
+      "label": "Years of Experience"
+    },
+    {
+      "value": "4.9",
+      "label": "Average Rating"
+    }
+  ],
+  "MARQUEE_WORDS": [
+    "Signature Haircuts",
+    "Skin Fades",
+    "Royal Hot Towel Shave",
+    "Beard Sculpting",
+    "Hair Colour",
+    "Keratin Smooth",
+    "Groom Packages"
+  ],
+  "HERO_IMAGE": "/images/salon-01.jpg"
+}
